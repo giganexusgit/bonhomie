@@ -5,7 +5,7 @@ a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;ob
 .wrap{width:min(1140px,100% - 32px);margin-inline:auto}.dark,.nav{background:var(--navy);color:#fff}
 h1,h2,.title,.logo{font-family:var(--head);font-style:italic;font-weight:800;text-transform:uppercase;line-height:1}h2{font-size:2.2rem;margin-bottom:16px}
 .nav{position:sticky;top:0;z-index:20}.bar{display:flex;align-items:center;gap:12px;height:72px}
-.logo{display:inline-flex;align-items:center}.logo img{width:auto;height:44px;object-fit:contain;display:block}.dark .logo img,.nav .logo img{filter:drop-shadow(0 0 8px #ffffffaa)}.card .logo{margin-bottom:10px}
+.logo{display:inline-flex;align-items:center}.logo img{width:auto;height:44px;object-fit:contain;display:block}.card .logo{margin-bottom:10px}
 .menu{display:flex;gap:28px;align-items:center;margin-left:auto}.menu a{position:relative}.menu i{position:absolute;left:0;right:0;bottom:-5px;height:3px;background:var(--orange)}
 .btn{display:inline-block;padding:11px 24px;border-radius:99px;border:2px solid transparent;font:700 1rem Barlow,sans-serif;cursor:pointer;background:none;color:inherit;transition:transform .2s,box-shadow .2s}
 .btn:hover{transform:translateY(-3px);box-shadow:0 8px 20px #0004}.sm{padding:5px 18px}.line{border-color:#fff}.blue{background:var(--blue)}.orange{background:var(--orange);color:var(--navy)}.ghost{border-color:var(--blue);color:var(--blue)}
